@@ -1,0 +1,37 @@
+# robots.txt for PHP Website
+
+User-agent: *
+Disallow: /admin/
+Disallow: /login.php
+Disallow: /cgi-bin/
+Disallow: /search
+Disallow: /*?s=*
+
+# Optional crawl delay
+Crawl-delay: 10
+
+# Block Bad Bots
+User-agent: BadBot
+Disallow: /
+
+User-agent: EvilBot
+Disallow: /
+
+# Block Specific Crawlers (optional)
+User-agent: baiduspider
+Disallow: /
+
+User-agent: Yandex
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Sitemap
+Sitemap: https://contourexteriors.com.au/sitemap.xml

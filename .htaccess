@@ -1,0 +1,28 @@
+# 1. Custom Error Pages
+ErrorDocument 404 /404.php
+
+# 2. Security: Disable Directory Browsing
+Options -Indexes
+
+# 3. WordPress and Routing Rules
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# --- CUSTOM 404 FIX START ---
+# If the request is for a .php file that DOES NOT exist, send to 404.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^.*\.php$ /404.php [L]
+# --- CUSTOM 404 FIX END ---
+
+# Block PHP execution in uploads
+RewriteRule ^wp-content/uploads/.*\.php$ - [F,L]
+
+# Standard WordPress Rules
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+

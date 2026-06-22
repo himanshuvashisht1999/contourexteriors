@@ -1,0 +1,574 @@
+{
+    "fencing": {
+    "type": "category",
+    "palings-fence": {
+      "type": "subcategory",
+      "palings-capping": {
+        "title": "Palings Fence with Protective Capping",
+        "images": [
+          "images/new/capping-new.jpeg"
+        ],
+        "intro": "Standard timber paling fence finished with a protective top cap for a premium look and extra durability.",
+        "content_sections": [{
+            "heading": "Designed for Longevity",
+            "text": "The addition of a top cap doesn't just provide a sleek, finished appearance; it acts as a roof for your fence. By protecting the end-grain of the timber palings from rain and sun, capping significantly reduces the risk of rotting, warping, and splitting over time."
+          },
+          {
+            "heading": "Privacy and Security",
+            "text": "Built with high-quality treated pine, our capped paling fences offer total privacy for your backyard. It is the go-to solution for homeowners looking for a traditional yet durable boundary that stands strong in the Australian climate."
+          }
+        ],
+        "key_features": [
+          "Protective Capping for water runoff",
+          "H3 Treated Pine for rot resistance",
+          "Premium Galvanised Nails to prevent rust streaks",
+          "Professional installation for perfect alignment"
+        ]
+      },
+      
+      "palings-no-capping": {
+        "title": "Standard Palings Fence",
+        "images": [
+          "images/new/standardpailingfence.jpeg",
+          "images/new/Standard-Palings-Fence1.jpg"
+        ],
+        "intro": "A standard paling fence designed for practical boundary fencing, offering privacy and a clean, traditional look.",
+            "content_sections": [
+              {
+                "heading": "Simple and Practical Boundary Fencing",
+                "text": "The standard palings fence is a common choice for residential boundaries. Built with treated timber palings, it provides reliable privacy and a straightforward design that suits most properties. It’s a cost-effective option for securing your space without unnecessary extras."
+              }
+            ],
+            "key_features": [
+              "Traditional Timber Paling Design",
+              "Treated Pine Construction",
+              "Affordable Boundary Solution",
+              "Provides Good Privacy",
+              "Suitable for Residential Properties"
+            ]
+      },
+      
+      "palings-hybrid": {
+        "title": "Hybrid Fence",
+        "images": [
+          "images/new/HybridFence1.jpg",
+          "images/new/HybridFence2.jpg",
+          "images/new/HybridFence3.jpg"
+        ],
+        "intro": "A modern steel fencing solution built using durable Australian made Bluescope steel panels for a clean and long-lasting finish.",
+         "content_sections": [
+            {
+              "heading": "Strong, Clean and Built to Last",
+              "text": "This fence features high-quality Australian made Bluescope steel panels designed for durability, privacy, and minimal maintenance. Its clean lines and solid construction make it a practical and modern choice for residential boundaries."
+            }
+          ],
+            "key_features": [
+                "Australian Made Bluescope Steel",
+                "Durable and Long Lasting",
+                "Low Maintenance Design",
+                "Modern Clean Appearance",
+                "Full Privacy Panels"
+              ]
+          }
+        },
+    "aluminum-fencing": {
+      "type": "subcategory",
+      "aluminum-pickets": {
+        "title": "Modern Aluminium Picket Fencing",
+        "images": [
+          "images/new/image1.png",
+          "images/new/image2.png"
+        ],
+        "intro": "Rust-free, low maintenance, and incredibly sharp. The modern answer to the classic picket fence.",
+        "content_sections": [{
+          "heading": "Style That Lasts Forever",
+          "text": "Unlike timber pickets that require constant painting and sanding, our powder-coated aluminium pickets look brand new for decades. They are perfect for front gardens where street appeal is everything."
+        }],
+        "key_features": [
+          "Rust-proof Aluminium construction",
+          "Premium Powder-Coated finish",
+          "Classic look with modern durability"
+        ]
+      },
+      "aluminum-battens": {
+        "title": "Aluminium Batten Privacy Screens",
+        "images": [
+          "images/new/Batten3.jpg",
+          "images/new/Batten2.jpg",
+          "images/new/Batten1.jpg"
+        ],
+        "intro": "Sleek, horizontal lines that provide privacy while maintaining airflow and light.",
+        "content_sections": [{
+          "heading": "Contemporary Privacy",
+          "text": "Aluminium battens are the top choice for modern home designs. They offer a secure barrier while giving your property an open, airy feel."
+        }],
+        "key_features": [
+          "Custom spacing for light control",
+          "Horizontal or Vertical installation",
+          "Adds significant value to home facade"
+        ]
+      },
+      "blade-fence": {
+        "title": "Architectural Aluminium Blade Fence",
+        "images": [
+          "images/new/blade-fence1.jpeg"
+        ],
+        "intro": "The perfect intersection of form and function. Our aluminium batten systems offer a sophisticated, linear aesthetic that balances absolute privacy with natural light and ventilation.",
+        "content_sections": [{
+            "heading": "Modern Design, Lasting Performance",
+            "text": "Aluminium battens have become the gold standard for contemporary Australian homes. Unlike timber, these powder-coated systems won't warp, crack, or require annual oiling. Whether you’re looking to hide a bulky AC unit, secure a balcony, or create a stunning street-facing facade, our batten screens provide a durable, low-maintenance solution that stays sharp for years."
+          },
+          {
+            "heading": "Customised for Your Space",
+            "text": "Every property is unique, which is why we offer total control over the configuration. Choose tight spacing for maximum seclusion or wider gaps to frame a view and encourage airflow. The clean lines can be oriented horizontally for a wider feel or vertically for a striking, modern look."
+          }
+        ],
+        "key_features": [
+          "Premium powder-coated finish (No painting or staining required)",
+          "Adjustable slat spacing for tailored privacy levels",
+          "Seamless 'hidden-fix' options for a clean, architectural finish",
+          "Engineered for durability in harsh coastal and sun-exposed environments",
+          "Available in a wide range of Interpon and Dulux powder coat colours"
+        ]
+      }
+    },
+    "feature-fence": {
+      "type": "subcategory",
+      "merbau-fence": {
+        "title": "Luxury Merbau Hardwood Fence",
+        "images": [
+          "images/new/Merbau1.jpg",
+          "images/new/image4.png",
+          "images/new/image3.png",
+          "images/new/Merbau2.jpg"
+        ],
+        "intro": "Warm, rich, and naturally beautiful. Merbau is the premium choice for feature fencing.",
+        "content_sections": [{
+            "heading": "Hardwood Excellence",
+            "text": "Merbau is a Class 1 durability hardwood, meaning it is naturally resistant to termites and rot. Its deep reddish-brown tones provide a high-end look that complements both modern and traditional gardens."
+          },
+          {
+            "heading": "Built to Last",
+            "text": "At CONTOUR Exteriors, we oil our Merbau to seal in the natural tannins, ensuring your fence looks vibrant and remains structurally sound against the Australian sun."
+          }
+        ],
+        "key_features": [
+          "Natural termite resistance",
+          "Rich, oily finish for durability",
+          "Architectural grade hardwood",
+          "Concealed fixing options available"
+        ]
+      },
+      "aluminum-slat-fence": {
+        "title": "Modern Aluminium Slat Fencing",
+        "images": [
+          "images/new/image5.png",
+          "images/new/image6.png"
+        ],
+        "intro": "Clean lines and contemporary style. Aluminium slats offer the perfect balance of privacy and airflow.",
+        "content_sections": [{
+            "heading": "The Modern Choice",
+            "text": "Our aluminium slat fencing is designed for homeowners who want a sleek, industrial aesthetic with zero maintenance. Unlike wood, these slats will never warp, rot, or require painting."
+          },
+          {
+            "heading": "Customizable Privacy",
+            "text": "We can customize the 'gap' between slats to provide as much or as little privacy as you need, making it an ideal choice for front yards and utility enclosures."
+          }
+        ],
+        "key_features": [
+          "Rust-free aluminium construction",
+          "Premium powder-coated finish",
+          "Available in multiple designer colours",
+          "Variable gap spacing for custom privacy"
+        ]
+      },
+      "picket-fence": {
+        "title": "Classic Picket Fencing",
+        "images": [
+          "images/new/classic -picket-fencing.jpeg",
+          "images/new/image7.png"
+        ],
+        "intro": "Timeless charm and street appeal. Perfect for heritage homes and traditional gardens.",
+        "content_sections": [{
+          "heading": "Heritage Appeal",
+          "text": "Nothing says 'home' like a classic picket fence. Our installations focus on perfectly straight lines and uniform spacing to ensure your property stands out in the neighborhood."
+        }],
+        "key_features": [
+          "Traditional aesthetic",
+          "High-quality treated timber",
+          "Custom heights and spacing",
+          "Increases property street value"
+        ]
+      },
+      "timber-pickets": {
+        "title": "Custom Styled Timber Pickets",
+        "images": [
+          "images/new/TimberPickets1.png",
+          "images/new/TimberPickets2.png"
+        ],
+        "intro": "Beyond the standard. Choose unique picket profiles to match your home's unique character.",
+        "content_sections": [{
+          "heading": "Tailored Profiles",
+          "text": "We offer a variety of picket head styles, including Windsor, Gothic, and Round-top. Each piece is treated to withstand ground moisture and the elements."
+        }],
+        "key_features": [
+          "Custom head profiles (Windsor/Gothic)",
+          "Treated pine for durability",
+          "Ready for custom painting or staining"
+        ]
+      },
+      "tubular-fence": {
+        "title": "Tubular Steel Security Fencing",
+        "images": [
+          "images/new/steel-security-fencing.jpg"
+        ],
+        "intro": "Strength and safety. The perfect solution for pool boundaries and perimeter security.",
+        "content_sections": [{
+          "heading": "Uncompromised Safety",
+          "text": "Our tubular fencing is built to exceed Australian safety standards. Whether it's for a pool area or a front boundary, these fences provide security without blocking your view."
+        }],
+        "key_features": [
+          "Meets Australian Pool Safety Standards",
+          "High-strength Galvanised Steel",
+          "Powder-coated for weather protection"
+        ]
+      }
+    },
+    "retaining-wall": {
+      "type": "subcategory",
+      "pine-sleeper": {
+        "title": "Treated Pine Sleeper Retaining Walls",
+        "images": [
+          "images/new/retaining-wall.jpeg"
+        ],
+        "intro": "Heavy-duty timber walls designed to level your garden and manage slopes.",
+        "content_sections": [{
+          "heading": "Engineered for Strength",
+          "text": "Sloped blocks can be a nightmare for drainage and usability. Our treated pine sleeper walls are engineered to hold back large volumes of earth while providing a clean, organic look to your landscaping."
+        }],
+        "key_features": [
+          "H4 Treated Pine for ground contact",
+          "Galvanised steel uprights for maximum support",
+          "Integrated drainage solutions"
+        ]
+      },
+      "concrete-sleeper": {
+        "title": "Structural Concrete Sleeper Walls",
+        "images": [
+          "images/new/concrete-sleeper1.jpeg"
+        ],
+        "intro": "The ultimate in structural retaining. Concrete sleepers will never rot, warp, or fail.",
+        "content_sections": [{
+          "heading": "Set and Forget",
+          "text": "Concrete sleepers are the gold standard for retaining. Reinforced with internal steel, these walls are designed to last a lifetime. Available in smooth grey or textured charcoal to match your home."
+        }],
+        "key_features": [
+          "Lifetime durability (No rot)",
+          "Termite proof",
+          "Available in multiple colors and textures"
+        ]
+      }
+    },
+    "colourbond-fence": {
+        "type": "subcategory",
+        "colourbond-fences": {
+        "title": "Colourbond Fencing",
+        "images": [
+          "images/new/colourbond-fencenew.jpg"
+        ],
+        "intro": "A strong, modern fencing solution made from high-quality steel, designed for privacy, durability, and minimal maintenance.",
+        "content_sections": [
+          {
+            "heading": "Strong and Low Maintenance",
+            "text": "Colourbond fencing is made from premium Bluescope steel, offering excellent durability against harsh weather conditions. It does not warp, rot, or require repainting, making it a long-term fencing solution."
+          }
+        ],
+        "key_features": [
+          "Genuine Bluescope Steel",
+          "Rust and termite resistant",
+          "Low maintenance (no painting required)",
+          "Modern clean appearance",
+          "Provides full privacy"
+        ]
+      },
+
+        "colourbond-cypress-post": {
+    "title": "Colourbond Fence with Cypress Posts",
+    "images": [
+      "images/new/hybridfencecolourbond.webp"
+    ],
+    "intro": "A hybrid fencing solution combining Colourbond steel panels with natural cypress timber posts for added strength and aesthetic appeal.",
+    "content_sections": [
+      {
+        "heading": "Best of Both Materials",
+        "text": "This design combines the durability of Colourbond steel panels with the natural strength and look of cypress timber posts. It enhances structural support while giving a more premium and unique finish."
+      }
+    ],
+    "key_features": [
+      "Steel panels with natural timber posts",
+      "Enhanced structural strength",
+      "Modern + natural aesthetic",
+      "Long-lasting and durable",
+      "Great for feature boundaries"
+    ]
+  }
+    },
+    "noise-reduction": {
+      "modular-acoustic-walls": {
+        "title": "ModularWalls Acoustic Fencing",
+        "images": [
+          "images/new/ModularWalls.jpeg"
+        ],
+        "intro": "A true Australian innovation, ModularWalls are engineered for smart, multifunctional solutions that elevate every outdoor space.",
+        "content_sections": [
+          {
+            "heading": "Acoustic-Rated for Peace and Privacy",
+            "text": "Designed for homes, neighborhoods, and commercial spaces, our modular systems are specifically engineered to provide a high-performance acoustic barrier. Whether you're blocking out traffic or neighborhood noise, these walls offer the ultimate in domestic peace."
+          },
+          {
+            "heading": "Unlimited Design Flexibility",
+            "text": "From classic to contemporary styling, our modular solutions offer a sleek, premium finish without the heavy masonry price tag. It is a smart, versatile choice for those looking to combine architectural aesthetics with structural durability."
+          }
+        ],
+        "key_features": [
+          "Acoustic-rated sound reduction",
+          "Australian Made & Engineered",
+          "Unlimited Design & Customisation flexibility",
+          "Suitable for Residential and Commercial use",
+          "Smart, multifunctional modular installation"
+        ]
+      }
+    }
+  },
+  
+  
+  
+    "decking": {
+    "type": "category",
+    "merbau-decking": {
+      "title": "Luxury Merbau Hardwood Decking",
+      "images": [
+        "images/new/Merbau-Hardwood-Decking.jpg"
+      ],
+      "intro": "The gold standard of Australian outdoor living.",
+      "content_sections": [{
+        "heading": "Natural Beauty",
+        "text": "Merbau is prized for its rich color and incredible hardness. Our decking is installed with concealed fixing options to provide a smooth, nail-free finish underfoot."
+      }],
+      "key_features": [
+        "Class 1 Hardwood",
+        "Termite and Rot resistant",
+        "Adds massive value to your property"
+      ]
+    },
+    "composite-decking": {
+      "title": "Next-Gen Composite Decking",
+      "images": [
+        "images/new/composite-decking.jpeg",
+        "images/new/composite-decking2.jpg",
+        "images/new/composite-decking3.jpg"
+      ],
+      "intro": "Enjoy your deck without the work. No oiling, no staining, ever.",
+      "content_sections": [{
+        "heading": "Ultra-Low Maintenance",
+        "text": "Modern composite decking looks just like real wood but is made from a blend of recycled wood and plastic. It won't fade, scratch, or splinter, leaving you more time to enjoy your weekends."
+      }],
+      "key_features": [
+        "No oiling or sanding required",
+        "UV Resistant (No fading)",
+        "Eco-friendly recycled materials"
+      ]
+    }
+  },
+
+    "pergola1": {
+    "type": "category",
+      "pergola": {
+        "title": "Custom Outdoor Pergolas",
+        "images": [
+            "images/new/pergola.jpeg",
+            "images/new/pergolas2.jpg",
+            "images/new/pergolas3.jpg"
+        ],
+        "intro": "Enhance your outdoor living space with a custom-designed pergola that provides the perfect balance of shade, style, and structural elegance.",
+        "content_sections": [
+            {
+                "heading": "Architectural Outdoor Living",
+                "text": "A pergola is more than just an outdoor structure; it’s an extension of your home. Whether you're looking for a traditional timber finish or a modern, sleek design, our pergolas are engineered to define your outdoor area while allowing for natural light and airflow."
+            },
+            {
+                "heading": "Designed for Your Lifestyle",
+                "text": "Our pergolas provide a versatile framework for your backyard. They offer the ideal support for climbing plants, integrated outdoor lighting, or even retractable shade systems, allowing you to create a comfortable sanctuary for entertaining guests or relaxing year-round."
+            }
+        ],
+        "key_features": [
+            "Custom-built to match your home’s architecture",
+            "Available in high-quality timber or low-maintenance metal finishes",
+            "Provides architectural interest and increases property value",
+            "Durable, weather-resistant construction for long-term use",
+            "Ideal for adding shade and defining outdoor entertainment zones"
+        ]
+    }
+  },
+
+    "landscaping": {
+    "type": "category",
+    "artificial-grass": {
+      "title": "Premium Artificial Grass Installation",
+      "images": [
+        "images/new/artificial-grass2.jpg",
+        "images/new/artificial-grass1.jpg"
+      ],
+      "intro": "A perfect, lush green lawn all year round with zero water or mowing.",
+      "content_sections": [{
+        "heading": "Evergreen Perfection",
+        "text": "Tired of brown patches and muddy paws? Our high-density synthetic turf feels soft and looks natural. It’s pet-friendly, child-safe, and saves you thousands in water bills and lawn care time."
+      }],
+      "key_features": [
+        "Zero maintenance",
+        "UV Stabilised (Stay green)",
+        "Perforated backing for drainage",
+        "Pet and Child friendly"
+      ]
+    },
+    "pavers": {
+      "title": "Architectural Paving Solutions",
+      "images": [
+        "images/new/Pavers1.jpeg"
+      ],
+      "intro": "From driveways to garden paths, our paving is built for heavy traffic and high style.",
+      "content_sections": [{
+        "heading": "Precision Paving",
+        "text": "A great paving job is all in the preparation. We ensure a solid, leveled base to prevent sinking and shifting, using premium stone and concrete pavers that match your home's aesthetic."
+      }],
+      "key_features": [
+        "Heavy-duty load bearing base",
+        "Wide range of stone and concrete textures",
+        "Weed-resistant jointing sand"
+      ]
+    },
+    "natural-grass": {
+      "title": "Premium Natural Turf Installation",
+      "images": [
+        "images/new/natural-grass.jpg"
+      ],
+      "intro": "Nothing beats the feel and cooling effect of a genuine, living lawn for your family and pets.",
+      "content_sections": [{
+        "heading": "The Real Green Difference",
+        "text": "We source the highest quality turf varieties, including Buffalo, Kikuyu, and Couch, specifically selected for your local climate. Our installation process focuses on soil preparation and nutrient-rich underlay to ensure your new lawn takes root quickly and stays healthy for years to come."
+      }],
+      "key_features": [
+        "Natural oxygen production and air cooling",
+        "Premium soil preparation and leveling",
+        "Drought-tolerant varieties available",
+        "Soft, safe play area for children and pets"
+      ]
+    },
+    "planters-boxes": {
+      "title": "Planter Boxes",
+      "images": [
+        "images/new/planter-boxes.jpg"
+      ],
+      "intro": "Add structure, depth, and vibrant life to your outdoor space with professionally crafted planter boxes.",
+      "content_sections": [{
+        "heading": "Elevated Garden Design",
+        "text": "Whether you want to grow your own vegetables or create a modern floral display, our custom planter boxes are designed for both style and durability. We use premium materials like treated pine, Merbau hardwood, or sleek composite timber to ensure your garden beds withstand the elements and provide a perfect environment for your plants."
+      }],
+      "key_features": [
+        "Custom sizes to fit any balcony or backyard",
+        "High-quality timber or composite finishes",
+        "Integrated drainage systems to prevent root rot",
+        "Perfect for 'Grow Your Own' veggie patches"
+      ]
+    }
+  },
+
+    "swing-gates": {
+    "type": "category",
+    "treated-pine-gate": {
+      "title": "Treated Pine Swing Gates",
+      "images": [
+        "images/new/treatedpinegate.webp"
+      ],
+      "intro": "A classic, cost-effective solution providing privacy and a natural aesthetic to your side access.",
+      "content_sections": [{
+        "heading": "Durable & Versatile",
+        "text": "Our treated pine gates are built using H3-rated timber to resist termites and decay. They offer a timeless look that can be stained or painted to perfectly match your existing timber fencing."
+      }],
+      "key_features": [
+        "H3 Pressure-treated for longevity",
+        "Galvanised heavy-duty hinges",
+        "Custom built to any opening size",
+        "Cost-effective privacy solution"
+      ]
+    },
+    "colourbond-gate": {
+      "title": "Colourbond Steel Swing Gates",
+      "images": [
+        "images/new/colourbond-gate.webp"
+      ],
+      "intro": "High-strength, low-maintenance steel gates designed to withstand the harshest Australian conditions.",
+      "content_sections": [{
+        "heading": "Secure & Sleek",
+        "text": "Available in the full range of genuine Colorbond colours, these gates provide total privacy and a clean, modern finish. They won't warp, rot, or require painting over time."
+      }],
+      "key_features": [
+        "Genuine Bluescope Steel",
+        "100% Fire resistant",
+        "No-maintenance finish",
+        "Secure latching systems"
+      ]
+    },
+    "tubular-security-gate": {
+      "title": "Tubular Security & Garden Gates",
+      "images": [
+        "images/new/tubular-security-gate.webp"
+      ],
+      "intro": "The perfect balance of visibility and security for front yards and pedestrian walkways.",
+      "content_sections": [{
+        "heading": "Strength without the Bulk",
+        "text": "Our tubular gates are manufactured from galvanized steel or aluminum and powder-coated for a sleek look. Ideal for keeping pets in while maintaining a clear view of the street."
+      }],
+      "key_features": [
+        "Rust-resistant powder coating",
+        "Modern and traditional styles",
+        "Durable security vertical bars",
+        "Lightweight yet high-strength"
+      ]
+    },
+    "merbau-gate": {
+      "title": "Premium Merbau Slatted Gates",
+      "images": [
+        "images/new/merbau-gate.webp"
+      ],
+      "intro": "Elegant hardwood gates that add a high-end, contemporary feel to any property entrance.",
+      "content_sections": [{
+        "heading": "Architectural Hardwood",
+        "text": "Merbau is famous for its durability and rich oil content. Our slatted gates feature horizontal or vertical timber slats on a sturdy metal frame for a modern 'designer' look."
+      }],
+      "key_features": [
+        "Natural Class 1 Hardwood",
+        "Internal steel frame for stability",
+        "Contemporary slatted design",
+        "Rich, natural wood grain finish"
+      ]
+    },
+    "timber-picket-gate": {
+      "title": "Traditional Timber Picket Gates",
+      "images": [
+        "images/new/timberfencepicketgate.webp"
+      ],
+      "intro": "Enhance your home's curb appeal with a charming, traditional timber picket entrance.",
+      "content_sections": [{
+        "heading": "Classic Cottage Charm",
+        "text": "Whether you want a flat top, pointed, or rounded picket, our timber gates are crafted to provide a welcoming entry to your garden or front porch."
+      }],
+      "key_features": [
+        "Available in multiple picket profiles",
+        "High-quality external grade timber",
+        "Perfect for front cottage gardens",
+        "Easy to paint or stain"
+      ]
+    }
+  }
+}
