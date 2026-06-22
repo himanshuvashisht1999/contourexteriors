@@ -126,6 +126,25 @@ $gallery_loop = $pdo->query("SELECT * FROM gallery ORDER BY id DESC");
 
     <!-- template styles -->
     <link rel="stylesheet" href="css/floens.css">
+    
+    <!-- Custom styling to prevent header navigation wrap -->
+    <style>
+        @media (min-width: 1200px) {
+            /* Reduce margin between the logo and navigation menu */
+            .main-header--two .main-header__logo {
+                margin-right: 40px !important;
+            }
+            /* Reduce spacing between individual menu items */
+            .main-menu .main-menu__list > li + li {
+                margin-left: 18px !important;
+            }
+            /* Prevent text wrap on menu items */
+            .main-menu .main-menu__list > li > a {
+                font-size: 15px !important;
+                white-space: nowrap !important;
+            }
+        }
+    </style>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
