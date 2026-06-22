@@ -208,10 +208,10 @@ $icons = ['icon-tile', 'icon-parquet', 'icon-tiles', 'icon-carpet'];
                     </div>
                     <div class="service-card-two__content">
                         <h3 class="service-card-two__title">
-                            <a href="service-details.php?id=<?php echo $sId; ?>"><?php echo $sData['title']; ?></a>
+                            <a href="service/<?php echo $sId; ?>"><?php echo $sData['title']; ?></a>
                         </h3>
                         <div class="service-card-two__bottom">
-                            <a href="service-details.php?id=<?php echo $sId; ?>"
+                            <a href="service/<?php echo $sId; ?>"
                                 class="service-card-two__link floens-btn">
                                 <span>service details</span>
                                 <i class="icon-right-arrow"></i>
@@ -225,7 +225,7 @@ $icons = ['icon-tile', 'icon-parquet', 'icon-tiles', 'icon-carpet'];
         </div>
 
         <div class="w-100 d-flex justify-content-center align-items-center">
-            <a href="services.php?cat=fencing" class="floens-btn main-header__btn mt-5">
+            <a href="services?cat=fencing" class="floens-btn main-header__btn mt-5">
                 <span>View All Services</span>
                 <i class="icon-right-arrow"></i>
             </a>

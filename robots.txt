@@ -1,37 +1,19 @@
-# robots.txt for PHP Website
+# robots.txt for Contour Exteriors - Premium Fencing, Decking & Landscaping
+# https://contourexteriors.com.au
 
 User-agent: *
 Disallow: /admin/
-Disallow: /login.php
-Disallow: /cgi-bin/
-Disallow: /search
-Disallow: /*?s=*
+Disallow: /PHPMailer/
+Disallow: /includes/
+Disallow: /send_mail.php
+Disallow: /thank-you.php
+Disallow: /sitemap.php
 
-# Optional crawl delay
-Crawl-delay: 10
+# Allow search engine crawlers to access structural site resources for visual rendering
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /fonts/
 
-# Block Bad Bots
-User-agent: BadBot
-Disallow: /
-
-User-agent: EvilBot
-Disallow: /
-
-# Block Specific Crawlers (optional)
-User-agent: baiduspider
-Disallow: /
-
-User-agent: Yandex
-Disallow: /
-
-User-agent: SemrushBot
-Disallow: /
-
-User-agent: AhrefsBot
-Disallow: /
-
-User-agent: MJ12bot
-Disallow: /
-
-# Sitemap
+# Sitemap location (dynamically generated via loops)
 Sitemap: https://contourexteriors.com.au/sitemap.xml

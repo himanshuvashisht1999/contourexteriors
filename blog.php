@@ -39,7 +39,7 @@ $blogs = $stmt->fetchAll();
                 <?php foreach ($blogs as $index => $blog): 
                     $day = date('d', strtotime($blog['created_at']));
                     $month = date('F', strtotime($blog['created_at']));
-                    $link = 'blog-details.php?slug=' . urlencode($blog['slug']);
+                    $link = 'blog/' . urlencode($blog['slug']);
                     
                     // Delay logic for wow animation
                     $delay = ($index % 3) * 200;

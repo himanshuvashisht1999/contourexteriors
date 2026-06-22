@@ -24,7 +24,7 @@
                         </div>
                         <ul class="list-unstyled footer-widget__links">
                             <li><a href="about.php">About Us</a></li>
-                            <li><a href="services.php?cat=fencing">Our Services</a></li>
+                            <li><a href="services">Services</a></li>
                             <li><a href="gallery.php">Project Gallery</a></li>
                             <li><a href="contact.php">Contact</a></li>
                         </ul>
@@ -38,11 +38,11 @@
                             <h2 class="footer-widget__title">Services</h2>
                         </div>
                         <ul class="list-unstyled footer-widget__links">
-                            <li><a href="services.php?cat=fencing">Colorbond Fencing</a></li>
-                            <li><a href="services.php?cat=fencing&sub=palings-fence">Timber Paling Fence</a></li>
-                            <li><a href="service-details.php?id=merbau-decking">Hardwood Decking</a></li>
-                            <li><a href="services.php?cat=fencing&sub=retaining-wall">Retaining Walls</a></li>
-                            <li><a href="services.php?cat=landscaping">Landscaping</a></li>
+                            <li><a href="services?cat=fencing">Colorbond Fencing</a></li>
+                            <li><a href="services?cat=fencing&sub=palings-fence">Timber Paling Fence</a></li>
+                             <li><a href="service/merbau-decking">Hardwood Decking</a></li>
+                            <li><a href="services?cat=fencing&sub=retaining-wall">Retaining Walls</a></li>
+                            <li><a href="services?cat=landscaping">Landscaping</a></li>
                         </ul>
                     </div>
                 </div>

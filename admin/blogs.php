@@ -28,79 +28,6 @@ function slugify($text) {
     return $text;
 }
 
-// Helper function to update sitemap.xml dynamically
-function update_sitemap_xml($pdo) {
-    $sitemap_path = '../sitemap.xml';
-    if (!file_exists($sitemap_path)) {
-        return false;
-    }
-
-    try {
-        // Load existing sitemap
-        $xml_content = file_get_contents($sitemap_path);
-        if (!$xml_content) return false;
-
-        $xml = simplexml_load_string($xml_content);
-        if (!$xml) return false;
-
-        // Collect all non-blog loc tags to preserve them
-        $preserved_urls = [];
-        foreach ($xml->url as $url) {
-            $loc = (string)$url->loc;
-            if (strpos($loc, 'blog-details.php') === false && strpos($loc, 'blog.php') === false) {
-                $preserved_urls[] = [
-                    'loc' => $loc,
-                    'lastmod' => (string)$url->lastmod,
-                    'priority' => (string)$url->priority
-                ];
-            }
-        }
-
-        // Fetch all published blogs from DB
-        $stmt = $pdo->prepare("SELECT slug, updated_at FROM blogs WHERE status = 'published' ORDER BY id DESC");
-        $stmt->execute();
-        $published_blogs = $stmt->fetchAll();
-
-        // Start rebuilding XML structure
-        $new_xml = new SimpleXMLElement('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"></urlset>');
-
-        // Re-append preserved pages
-        foreach ($preserved_urls as $p_url) {
-            $url_node = $new_xml->addChild('url');
-            $url_node->addChild('loc', htmlspecialchars($p_url['loc']));
-            if (!empty($p_url['lastmod'])) {
-                $url_node->addChild('lastmod', htmlspecialchars($p_url['lastmod']));
-            }
-            if (!empty($p_url['priority'])) {
-                $url_node->addChild('priority', htmlspecialchars($p_url['priority']));
-            }
-        }
-
-        // Add main blog listing url
-        $blog_list_node = $new_xml->addChild('url');
-        $blog_list_node->addChild('loc', 'https://contourexteriors.com.au/blog.php');
-        $blog_list_node->addChild('lastmod', date('c'));
-        $blog_list_node->addChild('priority', '0.80');
-
-        // Add published blogs detail URLs
-        foreach ($published_blogs as $blog) {
-            $blog_node = $new_xml->addChild('url');
-            $blog_node->addChild('loc', 'https://contourexteriors.com.au/blog-details.php?slug=' . htmlspecialchars($blog['slug']));
-            $blog_node->addChild('lastmod', date('c', strtotime($blog['updated_at'])));
-            $blog_node->addChild('priority', '0.80');
-        }
-
-        // Format and save XML
-        $dom = new DOMDocument("1.0");
-        $dom->preserveWhiteSpace = false;
-        $dom->formatOutput = true;
-        $dom->loadXML($new_xml->asXML());
-        return $dom->save($sitemap_path) !== false;
-    } catch (Exception $e) {
-        // Fail silently or handle error appropriately
-        return false;
-    }
-}
 
 // 2. Request Routing Processing Engine
 if (isset($_GET['action'])) {
@@ -168,9 +95,6 @@ if (isset($_GET['action'])) {
                     'status'           => $status,
                     'author'           => $author
                 ]);
-
-                // Update XML Sitemap
-                update_sitemap_xml($pdo);
 
                 $alert_message = 'Blog post successfully published and stored.';
                 $alert_type = 'success';
@@ -259,9 +183,6 @@ if (isset($_GET['action'])) {
                     'id'               => $id
                 ]);
 
-                // Update XML Sitemap
-                update_sitemap_xml($pdo);
-
                 $alert_message = 'Blog post successfully updated.';
                 $alert_type = 'success';
                 header("Location: blogs.php?msg=success_update");
@@ -290,9 +211,6 @@ if (isset($_GET['action'])) {
 
             $delete_stmt = $pdo->prepare("DELETE FROM blogs WHERE id = :id");
             $delete_stmt->execute(['id' => $blog_id]);
-
-            // Update XML Sitemap
-            update_sitemap_xml($pdo);
 
             $alert_message = 'Blog post was permanently deleted.';
             $alert_type = 'success';

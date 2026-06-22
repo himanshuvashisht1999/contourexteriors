@@ -50,9 +50,23 @@ $gallery_loop = $pdo->query("SELECT * FROM gallery ORDER BY id DESC");
 <html lang="en">
 
 <head>
-<meta charset="UTF-8">
- <meta charset="UTF-8">
+    <?php
+    // Dynamically calculate base URL for relative resources paths
+    $base_url = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http") . "://" . $_SERVER['HTTP_HOST'] . dirname($_SERVER['SCRIPT_NAME']) . "/";
+    $base_url = str_replace('\\', '/', $base_url);
+    $base_url = preg_replace('~/+$~', '/', $base_url);
+    ?>
+    <base href="<?= $base_url; ?>">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php
+    // If the browser requested a URL with query parameters (containing a '?'), disallow indexing to prevent duplicate content
+    if (isset($_SERVER['REQUEST_URI']) && strpos($_SERVER['REQUEST_URI'], '?') !== false) {
+        echo '    <meta name="robots" content="noindex, follow">' . "\n";
+    } else {
+        echo '    <meta name="robots" content="index, follow">' . "\n";
+    }
+    ?>
     <title><?= isset($seo_title) ? htmlspecialchars($seo_title) : "CONTOUR Exteriors | Premium Fencing, Decking & Landscaping Statewide Victoria"; ?></title>
     
     <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
@@ -200,87 +214,88 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <nav class="main-header__nav main-menu">
                             <ul class="main-menu__list">
                                 <li><a href="index.php">Home</a></li>
+                                <li><a href="services">Services</a></li>
 
                                 <li class="dropdown">
-                                    <a href="services.php?cat=fencing">Fencing</a>
+                                    <a href="services?cat=fencing">Fencing</a>
                                     <ul>
                                         <li class="dropdown">
-                                            <a href="services.php?cat=fencing&sub=palings-fence">Palings fence</a>
+                                            <a href="services?cat=fencing&sub=palings-fence">Palings fence</a>
                                             <ul>
-                                                <li><a href="service-details.php?id=palings-capping">Capping</a></li>
-                                                <li><a href="service-details.php?id=palings-no-capping">Without capping</a></li>
-                                                <li><a href="service-details.php?id=palings-hybrid">Hybrid Fence</a></li>
+                                                <li><a href="service/palings-capping">Capping</a></li>
+                                                <li><a href="service/palings-no-capping">Without capping</a></li>
+                                                <li><a href="service/palings-hybrid">Hybrid Fence</a></li>
                                             </ul>
                                         </li>
                                         <li class="dropdown">
-                                            <a href="services.php?cat=fencing&sub=aluminum-fencing">Aluminum fencing</a>
+                                            <a href="services?cat=fencing&sub=aluminum-fencing">Aluminum fencing</a>
                                             <ul>
-                                                <li><a href="service-details.php?id=aluminum-pickets">Aluminium pickets</a></li>
-                                                <li><a href="service-details.php?id=aluminum-battens">battens</a></li>
-                                                <li><a href="service-details.php?id=blade-fence">blade fence</a></li>
+                                                <li><a href="service/aluminum-pickets">Aluminium pickets</a></li>
+                                                <li><a href="service/aluminum-battens">battens</a></li>
+                                                <li><a href="service/blade-fence">blade fence</a></li>
                                             </ul>
                                         </li>
                                         <li class="dropdown">
-                                            <a href="services.php?cat=fencing&sub=feature-fence">Feature fence</a>
+                                            <a href="services?cat=fencing&sub=feature-fence">Feature fence</a>
                                             <ul>
-                                                <li><a href="service-details.php?id=merbau-fence">Merbau fence</a></li>
-                                                <li><a href="service-details.php?id=aluminum-slat-fence">Aluminium slat fence</a></li>
-                                                <li><a href="service-details.php?id=picket-fence">picket fence.</a></li>
-                                                <li><a href="service-details.php?id=timber-pickets">Timber Pickets</a></li>
-                                                <li><a href="service-details.php?id=tubular-fence">Tubular fence</a></li>
+                                                <li><a href="service/merbau-fence">Merbau fence</a></li>
+                                                <li><a href="service/aluminum-slat-fence">Aluminium slat fence</a></li>
+                                                <li><a href="service/picket-fence">picket fence.</a></li>
+                                                <li><a href="service/timber-pickets">Timber Pickets</a></li>
+                                                <li><a href="service/tubular-fence">Tubular fence</a></li>
                                             </ul>
                                         </li>
                                           <!-- NEW Colourbond Fence -->
                                         <li class="dropdown">
-                                            <a href="services.php?cat=fencing&sub=colourbond-fence">Colourbond Fence</a>
+                                            <a href="services?cat=fencing&sub=colourbond-fence">Colourbond Fence</a>
                                             <ul>
-                                                <li><a href="service-details.php?id=colourbond-fences">Colourbond Fence</a></li>
-                                                <li><a href="service-details.php?id=colourbond-cypress-post">Colourbond + Cypress Post</a></li>
+                                                <li><a href="service/colourbond-fences">Colourbond Fence</a></li>
+                                                <li><a href="service/colourbond-cypress-post">Colourbond + Cypress Post</a></li>
                                             </ul>
                                         </li>
                                         
                                         
                                         <li class="dropdown">
-                                            <a href="services.php?cat=fencing&sub=retaining-wall">Retaining Wall</a>
+                                            <a href="services?cat=fencing&sub=retaining-wall">Retaining Wall</a>
                                             <ul>
-                                                <li><a href="service-details.php?id=pine-sleeper">treated pine sleeper</a></li>
-                                                <li><a href="service-details.php?id=concrete-sleeper">concrete sleepers 2 colour</a></li>
+                                                <li><a href="service/pine-sleeper">treated pine sleeper</a></li>
+                                                <li><a href="service/concrete-sleeper">concrete sleepers 2 colour</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href="service-details.php?id=modular-acoustic-walls">Noise Cancellation Fence</a></li>
+                                        <li><a href="service/modular-acoustic-walls">Noise Cancellation Fence</a></li>
                                     </ul>
                                 </li>
 
                                 <li class="dropdown">
-                                    <a href="services.php?cat=decking">Decking</a>
+                                    <a href="services?cat=decking">Decking</a>
                                     <ul>
-                                        <li><a href="service-details.php?id=merbau-decking">merbau decking</a></li>
-                                        <li><a href="service-details.php?id=composite-decking">composite decking</a></li>
+                                        <li><a href="service/merbau-decking">merbau decking</a></li>
+                                        <li><a href="service/composite-decking">composite decking</a></li>
                                     </ul>
                                 </li>
 
-                                <!-- <li><a href="service-details.php?id=alfresco">Alfresco</a></li> -->
-                                <li><a href="service-details.php?id=pergola">Pergola</a></li>
+                                <!-- <li><a href="service/alfresco">Alfresco</a></li> -->
+                                <li><a href="service/pergola">Pergola</a></li>
 
                                 <li class="dropdown">
-                                    <a href="services.php?cat=landscaping">Landscaping</a>
+                                    <a href="services?cat=landscaping">Landscaping</a>
                                     <ul>
-                                        <li><a href="service-details.php?id=artificial-grass">Artificial grass</a></li>
-                                        <li><a href="service-details.php?id=natural-grass">Natural grass</a></li>
-                                        <li><a href="service-details.php?id=planters-boxes">Planters boxes</a></li>
-                                        <li><a href="service-details.php?id=pavers">Pavers</a></li>
+                                        <li><a href="service/artificial-grass">Artificial grass</a></li>
+                                        <li><a href="service/natural-grass">Natural grass</a></li>
+                                        <li><a href="service/planters-boxes">Planters boxes</a></li>
+                                        <li><a href="service/pavers">Pavers</a></li>
                                     </ul>
                                 </li>
                                 <li class="dropdown">
-                                    <a href="services.php?cat=swing-gates">gates</a>
+                                    <a href="services?cat=swing-gates">gates</a>
                                     <ul>
-                                        <li><a href="service-details.php?id=treated-pine-gate">Treated pine gate</a></li>
-                                        <li><a href="service-details.php?id=colourbond-gate">Colourbond gate</a></li>
-                                        <li><a href="service-details.php?id=tubular-security-gate">Tubular Security gate</a></li>
-                                        <li><a href="service-details.php?id=merbau-gate">Merbau gate</a></li>
-                                        <!--<li><a href="service-details.php?id=hybrid-fence">Hybrid fence</a></li>-->
-                                        <!--<li><a href="service-details.php?id=colourbond-cypress">Colourbond sheet and cypress post</a></li>-->
-                                        <li><a href="service-details.php?id=timber-picket-gate">Timber fence picket gate</a></li>
+                                        <li><a href="service/treated-pine-gate">Treated pine gate</a></li>
+                                        <li><a href="service/colourbond-gate">Colourbond gate</a></li>
+                                        <li><a href="service/tubular-security-gate">Tubular Security gate</a></li>
+                                        <li><a href="service/merbau-gate">Merbau gate</a></li>
+                                        <!--<li><a href="service/hybrid-fence">Hybrid fence</a></li>-->
+                                        <!--<li><a href="service/colourbond-cypress">Colourbond sheet and cypress post</a></li>-->
+                                        <li><a href="service/timber-picket-gate">Timber fence picket gate</a></li>
                                     </ul>
                                 </li>
 

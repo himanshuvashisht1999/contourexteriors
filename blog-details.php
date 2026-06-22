@@ -26,7 +26,7 @@ $seo_title       = !empty($blog['meta_title']) ? $blog['meta_title'] : $blog['ti
 $seo_description = !empty($blog['meta_description']) ? $blog['meta_description'] : $blog['summary'];
 $seo_keywords    = !empty($blog['meta_keywords']) ? $blog['meta_keywords'] : "Colorbond Fencing, Timber Paling Fence, Merbau Decking, Retaining Walls, Landscaping Statewide Victoria, Contour Exteriors";
 $seo_image       = !empty($blog['cover_image']) ? "https://www.contourexteriors.com.au/admin/" . htmlspecialchars($blog['cover_image']) : "https://www.contourexteriors.com.au/logo.png";
-$seo_url         = "https://www.contourexteriors.com.au/blog-details.php?slug=" . urlencode($blog['slug']);
+$seo_url         = "https://www.contourexteriors.com.au/blog/" . urlencode($blog['slug']);
 
 // 2. Build JSON-LD structured schema for search engines
 $date_published = date('c', strtotime($blog['created_at']));
@@ -145,7 +145,7 @@ $recent_posts = $recent_stmt->fetchAll();
                         <?php else: ?>
                             <ul class="sidebar__posts-list space-y-4 list-unstyled">
                                 <?php foreach ($recent_posts as $r_post): 
-                                    $r_link = 'blog-details.php?slug=' . urlencode($r_post['slug']);
+                                    $r_link = 'blog/' . urlencode($r_post['slug']);
                                     $r_img = !empty($r_post['cover_image']) && file_exists('admin/' . $r_post['cover_image'])
                                         ? 'admin/' . $r_post['cover_image']
                                         : 'images/loader.png';

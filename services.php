@@ -42,7 +42,7 @@ if ($cat && isset($data[$cat])) {
             $displayItems[] = [
                 'title' => $item['title'] ?? ucwords(str_replace('-', ' ', $key)),
                 'image' => getPlaceholderImage($item),
-                'link'  => "service-details.php?id=$key"
+                'link'  => "service/$key"
             ];
         }
     } else {
@@ -55,15 +55,43 @@ if ($cat && isset($data[$cat])) {
                 $displayItems[] = [
                     'title' => $item['title'],
                     'image' => getPlaceholderImage($item),
-                    'link'  => "service-details.php?id=$key"
+                    'link'  => "service/$key"
                 ];
             } else {
                 // It's a sub-group (like Palings-fence)
                 $displayItems[] = [
                     'title' => ucwords(str_replace('-', ' ', $key)),
                     'image' => getPlaceholderImage($item),
-                    'link'  => "services.php?cat=$cat&sub=$key"
+                    'link'  => "services?cat=$cat&sub=$key"
                 ];
+            }
+        }
+    }
+} else {
+    // If no specific category is requested, display ALL services across all categories
+    $pageTitle = "Our Services";
+    foreach ($data as $catKey => $catValue) {
+        foreach ($catValue as $key => $value) {
+            if ($key === 'type') continue;
+            if (is_array($value)) {
+                if (isset($value['type']) && $value['type'] === 'subcategory') {
+                    foreach ($value as $subKey => $subValue) {
+                        if ($subKey === 'type') continue;
+                        if (is_array($subValue) && isset($subValue['title'])) {
+                            $displayItems[] = [
+                                'title' => $subValue['title'],
+                                'image' => getPlaceholderImage($subValue),
+                                'link'  => "service/$subKey"
+                            ];
+                        }
+                    }
+                } else if (isset($value['title'])) {
+                    $displayItems[] = [
+                        'title' => $value['title'],
+                        'image' => getPlaceholderImage($value),
+                        'link'  => "service/$key"
+                    ];
+                }
             }
         }
     }
@@ -76,7 +104,7 @@ if ($cat && isset($data[$cat])) {
         <h2 class="page-header__title"><?php echo $pageTitle; ?></h2>
         <ul class="floens-breadcrumb list-unstyled">
             <li><i class="icon-home"></i> <a href="index.php">Home</a></li>
-            <li><a href="services.php">Services</a></li>
+            <li><a href="services">Services</a></li>
             <?php if($sub): ?><li><span><?php echo $pageTitle; ?></span></li><?php endif; ?>
         </ul>
     </div>
@@ -112,7 +140,7 @@ if ($cat && isset($data[$cat])) {
             <?php else: ?>
                 <div class="container text-center">
                     <h3>No services found for: <?php echo htmlspecialchars($pageTitle); ?></h3>
-                    <p>Try heading back to our <a href="services.php?cat=fencing">main services page</a>.</p>
+                    <p>Try heading back to our <a href="services?cat=fencing">main services page</a>.</p>
                 </div>
             <?php endif; ?>
 
