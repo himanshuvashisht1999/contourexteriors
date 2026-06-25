@@ -127,16 +127,22 @@ $gallery_loop = $pdo->query("SELECT * FROM gallery ORDER BY id DESC");
     <!-- template styles -->
     <link rel="stylesheet" href="css/floens.css">
     
-    <!-- Custom styling to prevent header navigation wrap -->
+    <!-- Custom styling to prevent header navigation wrap and center the menu -->
     <style>
         @media (min-width: 1200px) {
             /* Reduce margin between the logo and navigation menu */
             .main-header--two .main-header__logo {
-                margin-right: 40px !important;
+                margin-right: 0px !important;
+            }
+            /* Center the main navigation menu */
+            .main-header__nav.main-menu {
+                flex-grow: 1;
+                display: flex !important;
+                justify-content: center;
             }
             /* Reduce spacing between individual menu items */
             .main-menu .main-menu__list > li + li {
-                margin-left: 18px !important;
+                margin-left: 20px !important;
             }
             /* Prevent text wrap on menu items */
             .main-menu .main-menu__list > li > a {
@@ -230,7 +236,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <img src="logo.png" alt="Floens HTML" width="125">
                             </a>
                         </div><!-- /.main-header__logo -->
-                        <nav class="main-header__nav main-menu">
+                    </div><!-- /.main-header__left -->
+                    
+                    <nav class="main-header__nav main-menu">
                             <ul class="main-menu__list">
                                 <li><a href="index.php">Home</a></li>
                                 <li><a href="services">Services</a></li>
@@ -324,7 +332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                  <li><a href="contact.php">Contact</a></li>
                             </ul>
                         </nav>
-                    </div><!-- /.main-header__left -->
+                    
                     <div class="main-header__right">
                         <div class="mobile-nav__btn mobile-nav__toggler">
                             <span></span>
