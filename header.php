@@ -243,11 +243,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <li><a href="index.php">Home</a></li>
                                 <li><a href="services">Services</a></li>
 
-                                <li class="dropdown">
-                                    <a href="services?cat=fencing">Fencing</a>
+                                 <li class="dropdown">
+                                    <a href="services/fencing">Fencing</a>
                                     <ul>
                                         <li class="dropdown">
-                                            <a href="services?cat=fencing&sub=palings-fence">Palings fence</a>
+                                            <a href="services/fencing/palings-fence">Palings fence</a>
                                             <ul>
                                                 <li><a href="service/palings-capping">Capping</a></li>
                                                 <li><a href="service/palings-no-capping">Without capping</a></li>
@@ -255,7 +255,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                             </ul>
                                         </li>
                                         <li class="dropdown">
-                                            <a href="services?cat=fencing&sub=aluminum-fencing">Aluminum fencing</a>
+                                            <a href="services/fencing/aluminum-fencing">Aluminum fencing</a>
                                             <ul>
                                                 <li><a href="service/aluminum-pickets">Aluminium pickets</a></li>
                                                 <li><a href="service/aluminum-battens">battens</a></li>
@@ -263,18 +263,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                             </ul>
                                         </li>
                                         <li class="dropdown">
-                                            <a href="services?cat=fencing&sub=feature-fence">Feature fence</a>
+                                            <a href="services/fencing/feature-fence">Feature fence</a>
                                             <ul>
                                                 <li><a href="service/merbau-fence">Merbau fence</a></li>
                                                 <li><a href="service/aluminum-slat-fence">Aluminium slat fence</a></li>
                                                 <li><a href="service/picket-fence">picket fence.</a></li>
-                                                <li><a href="service/timber-pickets">Timber Pickets</a></li>
+                                                <li><a href="service/timber-pickets">Timber Pockets</a></li>
                                                 <li><a href="service/tubular-fence">Tubular fence</a></li>
                                             </ul>
                                         </li>
                                           <!-- NEW Colourbond Fence -->
                                         <li class="dropdown">
-                                            <a href="services?cat=fencing&sub=colourbond-fence">Colourbond Fence</a>
+                                            <a href="services/fencing/colourbond-fence">Colourbond Fence</a>
                                             <ul>
                                                 <li><a href="service/colourbond-fences">Colourbond Fence</a></li>
                                                 <li><a href="service/colourbond-cypress-post">Colourbond + Cypress Post</a></li>
@@ -283,7 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         
                                         
                                         <li class="dropdown">
-                                            <a href="services?cat=fencing&sub=retaining-wall">Retaining Wall</a>
+                                            <a href="services/fencing/retaining-wall">Retaining Wall</a>
                                             <ul>
                                                 <li><a href="service/pine-sleeper">treated pine sleeper</a></li>
                                                 <li><a href="service/concrete-sleeper">concrete sleepers 2 colour</a></li>
@@ -294,7 +294,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 </li>
 
                                 <li class="dropdown">
-                                    <a href="services?cat=decking">Decking</a>
+                                    <a href="services/decking">Decking</a>
                                     <ul>
                                         <li><a href="service/merbau-decking">merbau decking</a></li>
                                         <li><a href="service/composite-decking">composite decking</a></li>
@@ -305,7 +305,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <li><a href="service/pergola">Pergola</a></li>
 
                                 <li class="dropdown">
-                                    <a href="services?cat=landscaping">Landscaping</a>
+                                    <a href="services/landscaping">Landscaping</a>
                                     <ul>
                                         <li><a href="service/artificial-grass">Artificial grass</a></li>
                                         <li><a href="service/natural-grass">Natural grass</a></li>
@@ -314,7 +314,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                     </ul>
                                 </li>
                                 <li class="dropdown">
-                                    <a href="services?cat=swing-gates">gates</a>
+                                    <a href="services/swing-gates">gates</a>
                                     <ul>
                                         <li><a href="service/treated-pine-gate">Treated pine gate</a></li>
                                         <li><a href="service/colourbond-gate">Colourbond gate</a></li>

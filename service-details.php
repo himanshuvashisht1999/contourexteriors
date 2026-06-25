@@ -54,11 +54,11 @@ $mainImage = $imageGallery[0] . ""; // High quality for hero
                     <div class="service-sidebar__single">
                         <h3 class="service-sidebar__title">All Services</h3>
                         <ul class="service-sidebar__nav list-unstyled">
-                            <li><a href="services?cat=fencing">Fencing Solutions</a></li>
-                            <li><a href="services?cat=decking">Premium Decking</a></li>
-                            <li><a href="services?cat=landscaping">Expert Landscaping</a></li>
-                            <li><a href="services?cat=fencing&sub=retaining-wall">Retaining Walls</a></li>
-                            <li><a href="services?cat=swing-gates">Single Swing Gates</a></li>
+                            <li><a href="services/fencing">Fencing Solutions</a></li>
+                            <li><a href="services/decking">Premium Decking</a></li>
+                            <li><a href="services/landscaping">Expert Landscaping</a></li>
+                            <li><a href="services/fencing/retaining-wall">Retaining Walls</a></li>
+                            <li><a href="services/swing-gates">Single Swing Gates</a></li>
                         </ul>
                     </div>
                     

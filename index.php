@@ -225,7 +225,7 @@ $icons = ['icon-tile', 'icon-parquet', 'icon-tiles', 'icon-carpet'];
         </div>
 
         <div class="w-100 d-flex justify-content-center align-items-center">
-            <a href="services?cat=fencing" class="floens-btn main-header__btn mt-5">
+            <a href="services/fencing" class="floens-btn main-header__btn mt-5">
                 <span>View All Services</span>
                 <i class="icon-right-arrow"></i>
             </a>

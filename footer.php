@@ -38,11 +38,11 @@
                             <h2 class="footer-widget__title">Services</h2>
                         </div>
                         <ul class="list-unstyled footer-widget__links">
-                            <li><a href="services?cat=fencing">Colorbond Fencing</a></li>
-                            <li><a href="services?cat=fencing&sub=palings-fence">Timber Paling Fence</a></li>
+                            <li><a href="services/fencing/colourbond-fence">Colorbond Fencing</a></li>
+                            <li><a href="service/timber-pickets">Timber Paling Fence</a></li>
                              <li><a href="service/merbau-decking">Hardwood Decking</a></li>
-                            <li><a href="services?cat=fencing&sub=retaining-wall">Retaining Walls</a></li>
-                            <li><a href="services?cat=landscaping">Landscaping</a></li>
+                            <li><a href="services/fencing/retaining-wall">Retaining Walls</a></li>
+                            <li><a href="services/landscaping">Landscaping</a></li>
                         </ul>
                     </div>
                 </div>

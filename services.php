@@ -62,7 +62,7 @@ if ($cat && isset($data[$cat])) {
                 $displayItems[] = [
                     'title' => ucwords(str_replace('-', ' ', $key)),
                     'image' => getPlaceholderImage($item),
-                    'link'  => "services?cat=$cat&sub=$key"
+                    'link'  => "services/$cat/$key"
                 ];
             }
         }
@@ -140,7 +140,7 @@ if ($cat && isset($data[$cat])) {
             <?php else: ?>
                 <div class="container text-center">
                     <h3>No services found for: <?php echo htmlspecialchars($pageTitle); ?></h3>
-                    <p>Try heading back to our <a href="services?cat=fencing">main services page</a>.</p>
+                    <p>Try heading back to our <a href="services/fencing">main services page</a>.</p>
                 </div>
             <?php endif; ?>
 

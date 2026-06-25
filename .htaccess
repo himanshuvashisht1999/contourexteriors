@@ -19,6 +19,16 @@ RewriteRule ^.*\.php$ 404.php [L]
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
 # --- CLEAN URLS ROUTING START ---
+# Rewrite services with category and subcategory
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^services/([^/]+)/([^/]+)/?$ services.php?cat=$1&sub=$2 [L,QSA]
+
+# Rewrite services with category only
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^services/([^/]+)/?$ services.php?cat=$1 [L,QSA]
+
 # Rewrite services to services.php
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

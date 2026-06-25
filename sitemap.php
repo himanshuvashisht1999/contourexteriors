@@ -68,6 +68,38 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
       $json_data = json_decode(file_get_contents($services_json_path), true);
       if ($json_data) {
           $services_lastmod = get_file_lastmod($services_json_path);
+          
+          // 1. Output Category Pages
+          foreach ($json_data as $catKey => $catValue) {
+              if (isset($catValue['type']) && $catValue['type'] === 'category') {
+                  if ($catKey === 'pergola1') continue;
+                  ?>
+  <url>
+    <loc><?= $base_domain; ?>/services/<?= htmlspecialchars($catKey); ?></loc>
+    <lastmod><?= $services_lastmod; ?></lastmod>
+    <priority>0.80</priority>
+  </url>
+                  <?php
+              }
+          }
+
+          // 2. Output Subcategory Pages
+          foreach ($json_data as $catKey => $catValue) {
+              foreach ($catValue as $subKey => $subValue) {
+                  if ($subKey === 'type') continue;
+                  if (is_array($subValue) && isset($subValue['type']) && $subValue['type'] === 'subcategory') {
+                      ?>
+  <url>
+    <loc><?= $base_domain; ?>/services/<?= htmlspecialchars($catKey); ?>/<?= htmlspecialchars($subKey); ?></loc>
+    <lastmod><?= $services_lastmod; ?></lastmod>
+    <priority>0.80</priority>
+  </url>
+                      <?php
+                  }
+              }
+          }
+
+          // 3. Output Service Detail Pages
           foreach ($json_data as $catKey => $catValue) {
               foreach ($catValue as $key => $value) {
                   if ($key === 'type') continue;
